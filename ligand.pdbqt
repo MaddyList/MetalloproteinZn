@@ -1,0 +1,50 @@
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C3_3 
+REMARK    2  A    between atoms: C3_3  and  C6_6 
+REMARK    3  A    between atoms: N8_8  and  C12_12 
+REMARK    4  A    between atoms: N9_9  and  C13_13 
+REMARK    5  A    between atoms: C13_13  and  C18_19 
+ROOT
+ATOM      1  C18 SUB d   1      19.743 132.022  -0.895  0.00  0.00     0.027 A 
+ATOM      2  C21 SUB d   1      20.426 132.546  -1.990  0.00  0.00     0.023 A 
+ATOM      3  C22 SUB d   1      18.531 131.357  -1.068  0.00  0.00     0.023 A 
+ATOM      4  C25 SUB d   1      19.865 132.440  -3.262  0.00  0.00     0.024 A 
+ATOM      5  C26 SUB d   1      17.970 131.258  -2.334  0.00  0.00     0.024 A 
+ATOM      6  C27 SUB d   1      18.621 131.829  -3.424  0.00  0.00     0.044 A 
+ATOM      7  C28 SUB d   1      17.953 131.866  -4.684  0.00  0.00     0.099 C 
+ATOM      8  N29 SUB d   1      17.367 131.905  -5.680  0.00  0.00    -0.191 NA
+ENDROOT
+BRANCH   1   9
+ATOM      9  C13 SUB d   1      20.082 132.426   0.424  0.00  0.00    -0.021 C 
+BRANCH   9  10
+ATOM     10  N9  SUB d   1      20.133 132.977   1.738  0.00  0.00    -0.263 N 
+ATOM     11  C6  SUB d   1      19.676 134.218   2.083  0.00  0.00     0.121 A 
+ATOM     12  C10 SUB d   1      19.668 134.214   3.461  0.00  0.00     0.129 A 
+ATOM     13  N15 SUB d   1      20.100 133.007   3.955  0.00  0.00    -0.358 N 
+ATOM     14  C14 SUB d   1      20.370 132.280   2.891  0.00  0.00     0.197 A 
+ATOM     15  H15 SUB d   1      20.192 132.733   4.933  1.00  0.00     0.166 HD
+BRANCH  11  16
+ATOM     16  C3  SUB d   1      19.156 135.215   1.214  0.00  0.00    -0.027 C 
+BRANCH  16  17
+ATOM     17  N1  SUB d   1      18.423 136.227   0.464  0.00  0.00    -0.195 NA
+ATOM     18  C2  SUB d   1      17.022 135.762   0.508  0.00  0.00     0.097 C 
+ATOM     19  C5  SUB d   1      16.149 135.213  -0.619  0.00  0.00     0.113 C 
+ATOM     20  N8  SUB d   1      16.541 135.207  -1.929  0.00  0.00    -0.288 N 
+ATOM     21  C7  SUB d   1      17.863 135.646  -2.247  0.00  0.00     0.263 C 
+ATOM     22  C4  SUB d   1      18.583 136.016  -1.008  0.00  0.00     0.153 C 
+ATOM     23  O11 SUB d   1      18.417 135.684  -3.335  0.00  0.00    -0.267 OA
+BRANCH  20  24
+ATOM     24  C12 SUB d   1      15.602 134.835  -2.917  0.00  0.00     0.043 A 
+ATOM     25  C16 SUB d   1      14.686 133.813  -2.653  0.00  0.00     0.053 A 
+ATOM     26  C19 SUB d   1      13.774 133.424  -3.628  0.00  0.00     0.036 A 
+ATOM     27  C23 SUB d   1      13.695 134.108  -4.835  0.00  0.00     0.024 A 
+ATOM     28 Cl24 SUB d   1      12.805 132.034  -3.365  0.00  0.00    -0.084 Cl
+ATOM     29  C20 SUB d   1      14.578 135.155  -5.088  0.00  0.00     0.004 A 
+ATOM     30  C17 SUB d   1      15.558 135.485  -4.152  0.00  0.00     0.030 A 
+ENDBRANCH  20  24
+ENDBRANCH  16  17
+ENDBRANCH  11  16
+ENDBRANCH   9  10
+ENDBRANCH   1   9
+TORSDOF 5
